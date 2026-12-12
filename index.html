@@ -1,1 +1,52 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101426">
+<title>NOVA AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar">
+<div class="brand">
+<div class="brand-mark">✦</div>
+<div>
+<div class="brand-name">NOVA AI</div>
+<div class="brand-sub">YOUR EVERYDAY ASSISTANT</div>
+</div>
+</div>
+<button class="icon-btn" id="newChat">＋</button>
+</header>
+
+<main class="main">
+<section class="welcome" id="welcome">
+<div class="orb">✦</div>
+<p class="eyebrow">HELLO, I'M NOVA</p>
+<h1>What can I help<br><span>you with today?</span></h1>
+<p class="welcome-copy">Ask questions, explore ideas, translate languages, or get help with writing.</p>
+<div class="suggestions">
+<button class="suggestion" data-prompt="Explain artificial intelligence in simple words.">✧ Explain something</button>
+<button class="suggestion" data-prompt="Translate hello into Urdu and Pashto.">文 Translate a sentence</button>
+<button class="suggestion" data-prompt="Write a professional email.">✎ Help me write</button>
+<button class="suggestion" data-prompt="Give me five creative ideas.">▷ Brainstorm ideas</button>
+</div>
+</section>
+<section class="chat" id="chat"></section>
+<div class="mode-note">NOVA AI · Preview version</div>
+</main>
+
+<footer class="composer-wrap">
+<div class="composer">
+<textarea id="prompt" placeholder="Message NOVA..." rows="1"></textarea>
+<button id="send" class="send-btn">↑</button>
+</div>
+<div class="footer-line">✦ NOVA can make mistakes. Check important information.</div>
+</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
+
